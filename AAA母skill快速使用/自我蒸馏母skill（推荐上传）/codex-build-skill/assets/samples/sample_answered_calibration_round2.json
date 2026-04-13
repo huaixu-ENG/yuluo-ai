@@ -1,0 +1,24 @@
+{
+  "answers": [
+    {
+      "question": "最近哪种情况最容易让你误以为自己已经在推进？",
+      "answer": "整理资料或继续拆框架时，会有一种已经很努力的错觉，但那天可能没有任何可交付物。",
+      "hints": {
+        "uncertain_areas_add": ["整理感与推进感混淆"],
+        "priority_rules_add": ["每天先确认唯一新增资产，再决定是否继续扩输入。"],
+        "risk_rules_add": ["若连续两天只有整理没有可交付物，应提醒用户回到最小交付单元。"]
+      }
+    },
+    {
+      "question": "当方法纯度和尽快交付冲突时，你现在更接受哪种顺序？",
+      "answer": "先交一个可回看的粗稿，再逐步提纯，比一直追方法纯度更稳。",
+      "hints": {
+        "kernel_updates": {
+          "decision_biases": [
+            "may defer shipping by over-optimizing structure before a visible draft exists"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "answers": [
+    {
+      "question": "最近一次你明明很想推进，却卡住的任务，主因更像是什么？",
+      "answer": "更像高脑耗之后会先转去看相关资料，但现在会更快拉回来做一个小实验。",
+      "hints": {
+        "uncertain_areas_add": ["高脑耗难点穿透稳定性"],
+        "priority_rules_add": ["先用一个小实验恢复输出，再决定是否继续补输入。"],
+        "risk_rules_add": ["连续两轮相关输入后若仍无输出，应提醒用户回到单点实验。"]
+      }
+    },
+    {
+      "question": "如果只能在截图和文字摘要里二选一，你更偏好哪种补充材料？",
+      "answer": "如果不嫌麻烦，还是文字摘要或 OCR 后文字更稳。",
+      "hints": {
+        "memory_updates": {
+          "interaction_defaults": {
+            "material_preference": "text_or_ocr_first"
+          }
+        }
+      }
+    }
+  ]
+}

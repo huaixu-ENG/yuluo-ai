@@ -1,0 +1,36 @@
+{
+  "summary_zh": "根据新增项目记录和回答，判断这个人近期更容易被主线之外的新灵感截流，因此收紧主线优先规则。",
+  "new_material": [
+    {
+      "type": "project_note",
+      "note": "最近一周在主线项目推进中，因新灵感产生明显副线分流。"
+    }
+  ],
+  "identity_summary_append": "近期更明显表现出：在高兴奋灵感出现时，需要主动做主线/副线分层，否则容易把相关研究误当成有效推进。",
+  "priority_rules_add": [
+    "主线项目未产生当天唯一新增资产前，不要让副线灵感占用主要时段。"
+  ],
+  "risk_rules_add": [
+    "当连续两轮只有输入没有输出时，视为可能偏航，需要收缩任务粒度。"
+  ],
+  "update_prompts_add": [
+    "若新增材料显示高兴奋副线插入，优先追问主线是否已产出当天唯一新增资产。"
+  ],
+  "memory_updates": {
+    "interaction_defaults": {
+      "creative_mode": [
+        "主线目标",
+        "当前难点",
+        "今天唯一新增资产",
+        "这一步最容易出现的偏航",
+        "主线与副线是否已经分层"
+      ]
+    }
+  },
+  "kernel_updates": {
+    "priority_rules": [
+      "Mainline output before side inspiration."
+    ]
+  },
+  "report_append_zh": "本轮刷新后，分身应更积极地区分‘高价值副线灵感’与‘当前主线推进’，并在创作协作中优先要求说明今天的唯一新增资产。"
+}

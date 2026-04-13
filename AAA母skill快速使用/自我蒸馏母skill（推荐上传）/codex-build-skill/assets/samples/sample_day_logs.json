@@ -1,0 +1,22 @@
+[
+  {
+    "day": 1,
+    "planned": "完成蒸馏技能 README 初稿",
+    "actual": "完成 README 和技能定位，但没开始 7 日校准模块",
+    "matched_plan": false,
+    "deviation_reason": "范围估计偏乐观，先被更基础的结构工作占用",
+    "energy": 3,
+    "mood": 3,
+    "adjustment_for_tomorrow": "先补校准文档，再扩展题库"
+  },
+  {
+    "day": 2,
+    "planned": "补齐校准文档和样例",
+    "actual": "完成校准文档，顺带整理了样例目录",
+    "matched_plan": true,
+    "deviation_reason": "",
+    "energy": 4,
+    "mood": 4,
+    "adjustment_for_tomorrow": "开始做高档位补充"
+  }
+]

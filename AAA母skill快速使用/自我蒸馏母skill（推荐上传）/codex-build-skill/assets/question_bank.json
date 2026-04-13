@@ -1,0 +1,7633 @@
+[
+  {
+    "id": "s1-q01",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "即使没人催，我也会先把今天要做的事排出一个基本顺序。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "execution_activation",
+      "identity-anchor",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "structure_need": 1.0,
+      "execution_activation": 0.4
+    }
+  },
+  {
+    "id": "s1-q02",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "我更容易被“长期会不会后悔”驱动，而不是被“今天累不累”驱动。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "identity-anchor",
+      "long_termism",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s1-q03",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更让你不舒服的是哪一种？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": true,
+    "tags": [
+      "aesthetic_minimalism",
+      "ambiguity_tolerance",
+      "identity-anchor",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": 2,
+    "mid_batch": 1,
+    "options": {
+      "A": "环境很乱、东西没归位",
+      "B": "今天要做什么很模糊"
+    },
+    "choice_effects": {
+      "A": {
+        "aesthetic_minimalism": 0.8
+      },
+      "B": {
+        "structure_need": 1.5,
+        "ambiguity_tolerance": -1.5
+      }
+    }
+  },
+  {
+    "id": "s1-q04",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "新任务一来，我会先想边界和要求，再想怎么做出彩。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "identity-anchor",
+      "privacy_guard",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": 2,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "structure_need": 1.0,
+      "privacy_guard": 0.4
+    }
+  },
+  {
+    "id": "s1-q05",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "我会给自己保留一个只给自己看的空间，用来记录真实想法。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "privacy_guard",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s1-q06",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "别人突然打乱我的节奏，会明显影响我的状态。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "identity-anchor",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "structure_need": 0.8,
+      "ambiguity_tolerance": -0.8
+    }
+  },
+  {
+    "id": "s1-q07",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "short_answer",
+    "prompt_cn": "如果只用三句话介绍现在的自己，你会怎么说？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "identity-anchor",
+      "long_termism",
+      "privacy_guard",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": 3,
+    "manual_dims": [
+      "long_termism",
+      "privacy_guard",
+      "expression_directness"
+    ]
+  },
+  {
+    "id": "s1-q08",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "我对“还没想清楚就先公开表达”这件事比较谨慎。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "identity-anchor",
+      "privacy_guard",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "privacy_guard": 1.0,
+      "evidence_reliance": 0.5
+    }
+  },
+  {
+    "id": "s1-q09",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "我宁可先搭一个稳妥框架，也不愿直接冲进细节。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s1-q10",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你的起手式是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "identity-anchor",
+      "novelty_drive",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": 4,
+    "options": {
+      "A": "先搭骨架",
+      "B": "先试一小段再说"
+    },
+    "choice_effects": {
+      "A": {
+        "structure_need": 1.5
+      },
+      "B": {
+        "execution_activation": 1.0,
+        "novelty_drive": 0.8
+      }
+    }
+  },
+  {
+    "id": "s1-q11",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "我会因为不同场合而自动切换成不同版本的自己。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "privacy_guard",
+      "relation_boundary",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "relation_boundary": 0.8,
+      "privacy_guard": 0.5
+    }
+  },
+  {
+    "id": "s1-q12",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "我会把一些重要想法存起来，即使短期并不用得上。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "identity-anchor",
+      "long_termism",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "long_termism": 0.8,
+      "evidence_reliance": 0.5
+    }
+  },
+  {
+    "id": "s1-q13",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "我对自己的工作台、房间或桌面有一种“控制感需求”。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "identity-anchor",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 0.8,
+      "aesthetic_minimalism": 0.5
+    }
+  },
+  {
+    "id": "s1-q14",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "在别人还没理解前，我通常不会把自己的核心动机说得太满。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "privacy_guard",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s1-q15",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "我对自己答应过的事也会暗中记账。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "identity-anchor",
+      "long_termism",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 0.6,
+      "execution_activation": 0.6
+    }
+  },
+  {
+    "id": "s1-q16",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更吸引你的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "novelty_drive",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "options": {
+      "A": "稳定且可预期的节奏",
+      "B": "变化快、刺激强的节奏"
+    },
+    "choice_effects": {
+      "A": {
+        "structure_need": 1.0
+      },
+      "B": {
+        "novelty_drive": 1.5
+      }
+    }
+  },
+  {
+    "id": "s1-q17",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "经济安全感会明显改变我做决定的方式。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "long_termism",
+      "risk_posture",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": -0.8,
+      "long_termism": 0.5
+    }
+  },
+  {
+    "id": "s1-q18",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "我需要一个相对独立、不被持续打扰的思考角落。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "privacy_guard",
+      "relation_boundary",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 0.8,
+      "relation_boundary": 0.7
+    }
+  },
+  {
+    "id": "s1-q19",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "只要结构清楚，我的行动启动会快很多。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "identity-anchor",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 0.8,
+      "structure_need": 0.6
+    }
+  },
+  {
+    "id": "s1-q20",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "short_answer",
+    "prompt_cn": "回忆最近一次你觉得“这很像我”的时刻。那一刻你在做什么？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "identity-anchor",
+      "long_termism",
+      "relation_boundary",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "execution_activation",
+      "long_termism",
+      "relation_boundary"
+    ]
+  },
+  {
+    "id": "s1-q21",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "当没人催你时，我仍会优先把结构立住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s1-q22",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "只要环境突然被打乱，我也会尽量看长远后果，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "long_termism",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s1-q23",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "面对新任务刚出现，我不太愿意跳过保留不公开的部分这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "privacy_guard",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s1-q24",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次别人想加入你的节奏的经历。那次经历暴露了你哪一面？（奠基之门·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "identity-anchor",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "execution_activation"
+    ]
+  },
+  {
+    "id": "s1-q25",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "哪怕外人一时看不出来，你还没想清楚就被追问也会影响我是否还会容纳一点未确定。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "identity-anchor",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s1-q26",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "在没人催你里，我会比平时更明确地要求自己把结构立住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s1-q27",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "当环境突然被打乱时，我仍会优先看长远后果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "long_termism",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s1-q28",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "只要新任务刚出现，我也会尽量保留不公开的部分，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "privacy_guard",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s1-q29",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "面对别人想加入你的节奏，我不太愿意跳过把事情真正推进这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "identity-anchor",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 1.0
+    }
+  },
+  {
+    "id": "s1-q30",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次你还没想清楚就被追问的经历。那次经历暴露了你哪一面？（奠基之门·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "identity-anchor",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "ambiguity_tolerance"
+    ]
+  },
+  {
+    "id": "s1-q31",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "就算表面上没人注意到，没人催你也会影响我是否还会把结构立住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s1-q32",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "在环境突然被打乱里，我会比平时更明确地要求自己看长远后果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "long_termism",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s1-q33",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "当新任务刚出现时，我仍会优先保留不公开的部分。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "privacy_guard",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s1-q34",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "只要别人想加入你的节奏，我也会尽量把事情真正推进，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "identity-anchor",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 1.0
+    }
+  },
+  {
+    "id": "s1-q35",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "面对你还没想清楚就被追问，我不太愿意跳过容纳一点未确定这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "identity-anchor",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s1-q36",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次没人催你的经历。那次经历暴露了你哪一面？（奠基之门·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "structure_need",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "structure_need"
+    ]
+  },
+  {
+    "id": "s1-q37",
+    "stage_index": 1,
+    "stage_key": "identity-anchor",
+    "stage_name_cn": "奠基之门",
+    "type": "scale_5",
+    "prompt_cn": "在外人未必察觉的情况下，环境突然被打乱也会影响我是否还会看长远后果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "identity-anchor",
+      "long_termism",
+      "奠基之门"
+    ],
+    "high_batch": 1,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s2-q01",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "一条重要消息发出去前，我会在脑子里过一遍对方会怎么读。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "echo-hall",
+      "expression_directness",
+      "privacy_guard",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "privacy_guard": 0.7,
+      "expression_directness": -0.4
+    }
+  },
+  {
+    "id": "s2-q02",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更让你难受的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": true,
+    "tags": [
+      "echo-hall",
+      "expression_directness",
+      "privacy_guard",
+      "status_sensitivity",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "options": {
+      "A": "被误解",
+      "B": "被看见得太多"
+    },
+    "choice_effects": {
+      "A": {
+        "status_sensitivity": 0.8,
+        "expression_directness": 0.2
+      },
+      "B": {
+        "privacy_guard": 1.5
+      }
+    }
+  },
+  {
+    "id": "s2-q03",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "同一件事，我写出来通常比说出来更准确。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "echo-hall",
+      "evidence_reliance",
+      "expression_directness",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": 2,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "evidence_reliance": 0.5,
+      "expression_directness": 0.3
+    }
+  },
+  {
+    "id": "s2-q04",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "我会根据对象不同，自动调整语气软硬和信息密度。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "echo-hall",
+      "privacy_guard",
+      "relation_boundary",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": 2,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "relation_boundary": 0.8,
+      "privacy_guard": 0.4
+    }
+  },
+  {
+    "id": "s2-q05",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "我经常删掉本来想发出去的话，不是因为内容错了，而是因为暴露得太多。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "privacy_guard",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s2-q06",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "我会用幽默或轻描淡写来缓冲直白表达。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "emotional_regulation",
+      "expression_directness",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "expression_directness": 0.4,
+      "emotional_regulation": 0.4
+    }
+  },
+  {
+    "id": "s2-q07",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "short_answer",
+    "prompt_cn": "用一句话概括你的打字气质。",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "echo-hall",
+      "expression_directness",
+      "privacy_guard",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": 3,
+    "manual_dims": [
+      "expression_directness",
+      "aesthetic_minimalism",
+      "privacy_guard"
+    ]
+  },
+  {
+    "id": "s2-q08",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "面对父母、朋友、陌生人时，我像在使用不同的语言系统。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "relation_boundary",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "relation_boundary": 0.8
+    }
+  },
+  {
+    "id": "s2-q09",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "tradeoff_ab",
+    "prompt_cn": "你更先修哪一件事？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "emotional_regulation",
+      "evidence_reliance",
+      "expression_directness",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": 3,
+    "options": {
+      "A": "事实不准确",
+      "B": "语气太刺人"
+    },
+    "choice_effects": {
+      "A": {
+        "evidence_reliance": 1.5
+      },
+      "B": {
+        "emotional_regulation": 0.8,
+        "expression_directness": -0.8
+      }
+    }
+  },
+  {
+    "id": "s2-q10",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "在还没建立信任前，我更偏好文字而不是语音或电话。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "privacy_guard",
+      "relation_boundary",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "privacy_guard": 0.8,
+      "relation_boundary": 0.6
+    }
+  },
+  {
+    "id": "s2-q11",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "我用标点、换行、停顿去控制一句话的温度。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "echo-hall",
+      "expression_directness",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "aesthetic_minimalism": 0.5,
+      "expression_directness": 0.4
+    }
+  },
+  {
+    "id": "s2-q12",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "我会考虑一句话被截图、被转述、被误读后的样子。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "privacy_guard",
+      "status_sensitivity",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "privacy_guard": 1.0,
+      "status_sensitivity": 0.5
+    }
+  },
+  {
+    "id": "s2-q13",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "我不喜欢在自己还没想明白时被逼着表态。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "echo-hall",
+      "privacy_guard",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": -0.8,
+      "privacy_guard": 0.6
+    }
+  },
+  {
+    "id": "s2-q14",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "我写字时更容易直接，说话时更容易留缓冲。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "expression_directness",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "expression_directness": 0.7
+    }
+  },
+  {
+    "id": "s2-q15",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "我对词感和句子的干净程度有审美要求。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "echo-hall",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "aesthetic_minimalism": 1.0
+    }
+  },
+  {
+    "id": "s2-q16",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你的默认反应是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "emotional_regulation",
+      "expression_directness",
+      "relation_boundary",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "options": {
+      "A": "宁可先停一下，也不说自己并不认同的话",
+      "B": "先把气氛稳住，再慢慢修正内容"
+    },
+    "choice_effects": {
+      "A": {
+        "relation_boundary": 0.8,
+        "expression_directness": 0.6
+      },
+      "B": {
+        "emotional_regulation": 0.8,
+        "expression_directness": -0.4
+      }
+    }
+  },
+  {
+    "id": "s2-q17",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "公开表达之前，我脑子里有一层看不见的筛子。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "privacy_guard",
+      "relation_boundary",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 0.8,
+      "relation_boundary": 0.4
+    }
+  },
+  {
+    "id": "s2-q18",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "short_answer",
+    "prompt_cn": "最近一次你删掉一段话，是因为什么？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "expression_directness",
+      "privacy_guard",
+      "status_sensitivity",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "privacy_guard",
+      "status_sensitivity",
+      "expression_directness"
+    ]
+  },
+  {
+    "id": "s2-q19",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "我会通过称呼、语序、礼貌程度来标记关系距离。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "echo-hall",
+      "relation_boundary",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 0.8,
+      "aesthetic_minimalism": 0.3
+    }
+  },
+  {
+    "id": "s2-q20",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "short_answer",
+    "prompt_cn": "什么样的对话方式会让你有“终于被理解了”的感觉？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "expression_directness",
+      "privacy_guard",
+      "relation_boundary",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "relation_boundary",
+      "expression_directness",
+      "privacy_guard"
+    ]
+  },
+  {
+    "id": "s2-q21",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "当还没想清楚就要发出去时，我仍会优先把话说清。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "expression_directness",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "expression_directness": 1.0
+    }
+  },
+  {
+    "id": "s2-q22",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "只要对方可能截图转发，我也会尽量保留不公开的部分，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "privacy_guard",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s2-q23",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "面对你需要解释自己，我不太愿意跳过把情绪稳住这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "emotional_regulation",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": 1.0
+    }
+  },
+  {
+    "id": "s2-q24",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次关系不同的人同时在看的经历。那次经历暴露了你哪一面？（回声之厅·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "echo-hall",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "aesthetic_minimalism"
+    ]
+  },
+  {
+    "id": "s2-q25",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "即便不会立刻被别人看出来，一句话可能被误读也会影响我是否还会守住边界。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "relation_boundary",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s2-q26",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "在还没想清楚就要发出去里，我会比平时更明确地要求自己把话说清。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "expression_directness",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "expression_directness": 1.0
+    }
+  },
+  {
+    "id": "s2-q27",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "当对方可能截图转发时，我仍会优先保留不公开的部分。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "privacy_guard",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s2-q28",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "只要你需要解释自己，我也会尽量把情绪稳住，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "emotional_regulation",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": 1.0
+    }
+  },
+  {
+    "id": "s2-q29",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "面对关系不同的人同时在看，我不太愿意跳过保持干净和克制这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "echo-hall",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "aesthetic_minimalism": 1.0
+    }
+  },
+  {
+    "id": "s2-q30",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次一句话可能被误读的经历。那次经历暴露了你哪一面？（回声之厅·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "relation_boundary",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "relation_boundary"
+    ]
+  },
+  {
+    "id": "s2-q31",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "别人未必当场看出来时，还没想清楚就要发出去也会影响我是否还会把话说清。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "expression_directness",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "expression_directness": 1.0
+    }
+  },
+  {
+    "id": "s2-q32",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "在对方可能截图转发里，我会比平时更明确地要求自己保留不公开的部分。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "privacy_guard",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s2-q33",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "当你需要解释自己时，我仍会优先把情绪稳住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "emotional_regulation",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": 1.0
+    }
+  },
+  {
+    "id": "s2-q34",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "只要关系不同的人同时在看，我也会尽量保持干净和克制，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "echo-hall",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "aesthetic_minimalism": 1.0
+    }
+  },
+  {
+    "id": "s2-q35",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "面对一句话可能被误读，我不太愿意跳过守住边界这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "relation_boundary",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s2-q36",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次还没想清楚就要发出去的经历。那次经历暴露了你哪一面？（回声之厅·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "expression_directness",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "expression_directness"
+    ]
+  },
+  {
+    "id": "s2-q37",
+    "stage_index": 2,
+    "stage_key": "echo-hall",
+    "stage_name_cn": "回声之厅",
+    "type": "scale_5",
+    "prompt_cn": "就算外表看不出来，对方可能截图转发也会影响我是否还会保留不公开的部分。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "echo-hall",
+      "privacy_guard",
+      "回声之厅"
+    ],
+    "high_batch": 2,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s3-q01",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "tradeoff_ab",
+    "prompt_cn": "如果只能二选一，你更愿意保哪一个？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": true,
+    "tags": [
+      "novelty_drive",
+      "risk_posture",
+      "structure_need",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "options": {
+      "A": "自由但不稳",
+      "B": "稳定但受限"
+    },
+    "choice_effects": {
+      "A": {
+        "risk_posture": 1.0,
+        "novelty_drive": 0.6
+      },
+      "B": {
+        "structure_need": 0.8,
+        "risk_posture": -0.8
+      }
+    }
+  },
+  {
+    "id": "s3-q02",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "我很难为了短期利益，去做长期会看不起自己的事。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s3-q03",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "我对“有没有根据”的在意程度，常常高于“别人信不信”。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "evidence_reliance",
+      "status_sensitivity",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": 2,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "evidence_reliance": 1.0,
+      "status_sensitivity": -0.4
+    }
+  },
+  {
+    "id": "s3-q04",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更难忍的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": true,
+    "tags": [
+      "execution_activation",
+      "structure_need",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": 2,
+    "mid_batch": 2,
+    "options": {
+      "A": "规则混乱",
+      "B": "结果低效"
+    },
+    "choice_effects": {
+      "A": {
+        "structure_need": 1.2
+      },
+      "B": {
+        "execution_activation": 0.8
+      }
+    }
+  },
+  {
+    "id": "s3-q05",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "我宁可让别人暂时不舒服，也不愿把关键问题糊过去。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "expression_directness": 0.8,
+      "long_termism": 0.4
+    }
+  },
+  {
+    "id": "s3-q06",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "我对公平感的敏锐，常常高于对表面和气的需求。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "relation_boundary",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "expression_directness": 0.5,
+      "relation_boundary": 0.4
+    }
+  },
+  {
+    "id": "s3-q07",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "short_answer",
+    "prompt_cn": "说一个你坚持过、但身边人不一定理解的原则。",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "long_termism",
+      "relation_boundary",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": 3,
+    "manual_dims": [
+      "long_termism",
+      "relation_boundary",
+      "evidence_reliance"
+    ]
+  },
+  {
+    "id": "s3-q08",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "如果一个决定会影响很久，我会明显变得更谨慎。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "risk_posture",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "long_termism": 0.8,
+      "risk_posture": -0.6
+    }
+  },
+  {
+    "id": "s3-q09",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "我不太愿意把“感觉差不多”当成足够的理由。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "evidence_reliance": 0.8
+    }
+  },
+  {
+    "id": "s3-q10",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更让你抗拒的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "expression_directness",
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": 4,
+    "options": {
+      "A": "明知不对却顺着来",
+      "B": "为了正确而让气氛变差"
+    },
+    "choice_effects": {
+      "A": {
+        "expression_directness": 0.8,
+        "long_termism": 0.5
+      },
+      "B": {
+        "emotional_regulation": 0.4,
+        "expression_directness": -0.6
+      }
+    }
+  },
+  {
+    "id": "s3-q11",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "当真话和体面冲突时，我会明显犹豫，但最终还是偏向前者。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "status_sensitivity",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "expression_directness": 0.7,
+      "status_sensitivity": 0.2
+    }
+  },
+  {
+    "id": "s3-q12",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "我会为未来的自己保留选择权，即使眼前看起来慢一点。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "risk_posture",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "long_termism": 0.9,
+      "risk_posture": -0.2
+    }
+  },
+  {
+    "id": "s3-q13",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "如果一个东西逻辑不稳，我很难因为“大家都这么做”就接受。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "status_sensitivity",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 0.9,
+      "status_sensitivity": -0.3
+    }
+  },
+  {
+    "id": "s3-q14",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "我对“值不值得”的判断，常常带有很强的长期坐标。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 0.8
+    }
+  },
+  {
+    "id": "s3-q15",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "哪怕没人看到，我也会在意这件事是否符合自己的标准。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "structure_need",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 0.6,
+      "structure_need": 0.4
+    }
+  },
+  {
+    "id": "s3-q16",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你的底层取向是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "execution_activation",
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "options": {
+      "A": "先求方向正确",
+      "B": "先求推进起来"
+    },
+    "choice_effects": {
+      "A": {
+        "long_termism": 0.8,
+        "evidence_reliance": 0.4
+      },
+      "B": {
+        "execution_activation": 1.0
+      }
+    }
+  },
+  {
+    "id": "s3-q17",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "我能接受暂时的笨拙，但不太能接受价值上的自我背叛。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 0.9
+    }
+  },
+  {
+    "id": "s3-q18",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "short_answer",
+    "prompt_cn": "说一个你后来推翻过的旧判断。你为什么会推翻它？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "evidence_reliance",
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "evidence_reliance",
+      "ambiguity_tolerance",
+      "long_termism"
+    ]
+  },
+  {
+    "id": "s3-q19",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "我会把一个人如何对待弱者，当作很重要的价值信号。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "relation_boundary",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 0.4,
+      "long_termism": 0.4
+    }
+  },
+  {
+    "id": "s3-q20",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "short_answer",
+    "prompt_cn": "如果必须删掉一个你最在乎的价值词，它会最难删掉哪个？为什么？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "relation_boundary",
+      "status_sensitivity",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "long_termism",
+      "relation_boundary",
+      "status_sensitivity"
+    ]
+  },
+  {
+    "id": "s3-q21",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "当效率和公平冲突时，我仍会优先看长远后果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s3-q22",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "只要短期收益很诱人，我也会尽量先看根据和验证，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s3-q23",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "面对对方情绪很强，我不太愿意跳过承担试错这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk_posture",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": 1.0
+    }
+  },
+  {
+    "id": "s3-q24",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次规则不完善的经历。那次经历暴露了你哪一面？（权衡之秤·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "structure_need",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "structure_need"
+    ]
+  },
+  {
+    "id": "s3-q25",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "哪怕别人一时看不出来，真话会伤人也会影响我是否还会留意外部评价的牵引。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "status_sensitivity",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 1.0
+    }
+  },
+  {
+    "id": "s3-q26",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "在效率和公平冲突里，我会比平时更明确地要求自己看长远后果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s3-q27",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "当短期收益很诱人时，我仍会优先先看根据和验证。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s3-q28",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "只要对方情绪很强，我也会尽量承担试错，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk_posture",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": 1.0
+    }
+  },
+  {
+    "id": "s3-q29",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "面对规则不完善，我不太愿意跳过把结构立住这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "structure_need",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s3-q30",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次真话会伤人的经历。那次经历暴露了你哪一面？（权衡之秤·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "status_sensitivity",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "status_sensitivity"
+    ]
+  },
+  {
+    "id": "s3-q31",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "在外人不一定察觉时，效率和公平冲突也会影响我是否还会看长远后果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s3-q32",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "在短期收益很诱人里，我会比平时更明确地要求自己先看根据和验证。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s3-q33",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "当对方情绪很强时，我仍会优先承担试错。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk_posture",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": 1.0
+    }
+  },
+  {
+    "id": "s3-q34",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "只要规则不完善，我也会尽量把结构立住，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "structure_need",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s3-q35",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "面对真话会伤人，我不太愿意跳过留意外部评价的牵引这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "status_sensitivity",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 1.0
+    }
+  },
+  {
+    "id": "s3-q36",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次效率和公平冲突的经历。那次经历暴露了你哪一面？（权衡之秤·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "long_termism"
+    ]
+  },
+  {
+    "id": "s3-q37",
+    "stage_index": 3,
+    "stage_key": "value-balance",
+    "stage_name_cn": "权衡之秤",
+    "type": "scale_5",
+    "prompt_cn": "就算暂时没人看出来，短期收益很诱人也会影响我是否还会先看根据和验证。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "value-balance",
+      "权衡之秤"
+    ],
+    "high_batch": 3,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s4-q01",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "我对“别人是否越过了我的边界”非常敏感。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s4-q02",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更让你难受的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": true,
+    "tags": [
+      "ambiguity_tolerance",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "options": {
+      "A": "对方自来熟、越界太快",
+      "B": "对方一直客气但始终模糊"
+    },
+    "choice_effects": {
+      "A": {
+        "relation_boundary": 1.4
+      },
+      "B": {
+        "ambiguity_tolerance": -0.8,
+        "relation_boundary": 0.5
+      }
+    }
+  },
+  {
+    "id": "s4-q03",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "我会根据关系深浅决定自己能暴露到什么程度。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "privacy_guard",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": 2,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "relation_boundary": 0.8,
+      "privacy_guard": 0.8
+    }
+  },
+  {
+    "id": "s4-q04",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "如果我答应帮忙，我会在心里同时计算成本和边界。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "long_termism",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": 2,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "relation_boundary": 0.8,
+      "long_termism": 0.4
+    }
+  },
+  {
+    "id": "s4-q05",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "我不喜欢别人用“情分”代替清晰的尊重。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "relation_boundary": 0.8,
+      "expression_directness": 0.4
+    }
+  },
+  {
+    "id": "s4-q06",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "我在亲密关系里并不是没有情绪，只是不一定愿意立即摊开。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "privacy_guard",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "privacy_guard": 0.7,
+      "emotional_regulation": 0.4
+    }
+  },
+  {
+    "id": "s4-q07",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "short_answer",
+    "prompt_cn": "你最讨厌别人怎样对待你？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "privacy_guard",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": 3,
+    "manual_dims": [
+      "relation_boundary",
+      "privacy_guard",
+      "expression_directness"
+    ]
+  },
+  {
+    "id": "s4-q08",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "当关系重要时，我说话反而可能更克制。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "privacy_guard",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "privacy_guard": 0.7,
+      "expression_directness": -0.3
+    }
+  },
+  {
+    "id": "s4-q09",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你的拒绝方式是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "expression_directness",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": 3,
+    "options": {
+      "A": "直接说不",
+      "B": "先解释很多再慢慢退"
+    },
+    "choice_effects": {
+      "A": {
+        "expression_directness": 1.2,
+        "relation_boundary": 0.6
+      },
+      "B": {
+        "expression_directness": -0.6,
+        "emotional_regulation": 0.4
+      }
+    }
+  },
+  {
+    "id": "s4-q10",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "我会分得很清：谁可以问、谁不该问、谁现在还不能问。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s4-q11",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "如果对方长期越界，我会逐渐减少给他的真实信息。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "privacy_guard",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "privacy_guard": 0.8,
+      "relation_boundary": 0.8
+    }
+  },
+  {
+    "id": "s4-q12",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "我可以很重情，但前提是关系本身值得。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "relation_boundary": 0.5,
+      "long_termism": 0.5
+    }
+  },
+  {
+    "id": "s4-q13",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "对我来说，被尊重比被热情对待更重要。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 0.8
+    }
+  },
+  {
+    "id": "s4-q14",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "如果我感觉对方只是在消费我，我会明显后撤。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "privacy_guard",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 0.9,
+      "privacy_guard": 0.6
+    }
+  },
+  {
+    "id": "s4-q15",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更让你受不了的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "options": {
+      "A": "别人替你做主",
+      "B": "别人什么都不说让你猜"
+    },
+    "choice_effects": {
+      "A": {
+        "relation_boundary": 1.2
+      },
+      "B": {
+        "ambiguity_tolerance": -1.0
+      }
+    }
+  },
+  {
+    "id": "s4-q16",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "面对父母和面对朋友，我的边界表达方式明显不同。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 0.7,
+      "expression_directness": 0.3
+    }
+  },
+  {
+    "id": "s4-q17",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "如果一段关系必须靠我不断让步才能维持，我会重新评估它。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 0.8,
+      "long_termism": 0.5
+    }
+  },
+  {
+    "id": "s4-q18",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "short_answer",
+    "prompt_cn": "说一次你成功保护住自己边界的经历。",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "expression_directness",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "relation_boundary",
+      "expression_directness",
+      "emotional_regulation"
+    ]
+  },
+  {
+    "id": "s4-q19",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "我愿意照顾别人，但不喜欢被默认应该照顾。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "relational-mirror",
+      "status_sensitivity",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 0.8,
+      "status_sensitivity": 0.2
+    }
+  },
+  {
+    "id": "s4-q20",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "short_answer",
+    "prompt_cn": "你最想被怎样靠近，而不是被怎样打扰？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "privacy_guard",
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "relation_boundary",
+      "privacy_guard",
+      "expression_directness"
+    ]
+  },
+  {
+    "id": "s4-q21",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "当别人越界时，我仍会优先守住边界。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s4-q22",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "只要对方沉默不说，我也会尽量把话说清，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "expression_directness": 1.0
+    }
+  },
+  {
+    "id": "s4-q23",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "面对家人施压，我不太愿意跳过保留不公开的部分这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "privacy_guard",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s4-q24",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次朋友请求帮助的经历。那次经历暴露了你哪一面？（他人之镜·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "emotional_regulation"
+    ]
+  },
+  {
+    "id": "s4-q25",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "即便外人未必看得出来，你需要拒绝别人也会影响我是否还会容纳一点未确定。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s4-q26",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "在别人越界里，我会比平时更明确地要求自己守住边界。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s4-q27",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "当对方沉默不说时，我仍会优先把话说清。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "expression_directness": 1.0
+    }
+  },
+  {
+    "id": "s4-q28",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "只要家人施压，我也会尽量保留不公开的部分，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "privacy_guard",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s4-q29",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "面对朋友请求帮助，我不太愿意跳过把情绪稳住这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": 1.0
+    }
+  },
+  {
+    "id": "s4-q30",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次你需要拒绝别人的经历。那次经历暴露了你哪一面？（他人之镜·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "ambiguity_tolerance"
+    ]
+  },
+  {
+    "id": "s4-q31",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "哪怕当下不容易被看出来，别人越界也会影响我是否还会守住边界。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s4-q32",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "在对方沉默不说里，我会比平时更明确地要求自己把话说清。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "expression_directness": 1.0
+    }
+  },
+  {
+    "id": "s4-q33",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "当家人施压时，我仍会优先保留不公开的部分。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "privacy_guard",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s4-q34",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "只要朋友请求帮助，我也会尽量把情绪稳住，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": 1.0
+    }
+  },
+  {
+    "id": "s4-q35",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "面对你需要拒绝别人，我不太愿意跳过容纳一点未确定这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s4-q36",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次别人越界的经历。那次经历暴露了你哪一面？（他人之镜·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "relation_boundary"
+    ]
+  },
+  {
+    "id": "s4-q37",
+    "stage_index": 4,
+    "stage_key": "relational-mirror",
+    "stage_name_cn": "他人之镜",
+    "type": "scale_5",
+    "prompt_cn": "即使表面上看不出来，对方沉默不说也会影响我是否还会把话说清。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "relational-mirror",
+      "他人之镜"
+    ],
+    "high_batch": 4,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "expression_directness": 1.0
+    }
+  },
+  {
+    "id": "s5-q01",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "高收益如果伴随高失控感，我会先压住冲动。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "risk_posture": -0.9,
+      "evidence_reliance": 0.5
+    }
+  },
+  {
+    "id": "s5-q02",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更吸引你的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": true,
+    "tags": [
+      "long_termism",
+      "novelty_drive",
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "options": {
+      "A": "稳但慢的积累",
+      "B": "快但波动大的机会"
+    },
+    "choice_effects": {
+      "A": {
+        "risk_posture": -1.0,
+        "long_termism": 0.5
+      },
+      "B": {
+        "risk_posture": 1.2,
+        "novelty_drive": 0.8
+      }
+    }
+  },
+  {
+    "id": "s5-q03",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "我会留意自己是不是被“体面”或“不甘心”推着做决定。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": 2,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "status_sensitivity": 0.7,
+      "evidence_reliance": 0.4
+    }
+  },
+  {
+    "id": "s5-q04",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "当一件事输了会很难看时，我会明显更谨慎。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "risk-and-status",
+      "risk_posture",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": 2,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "status_sensitivity": 0.8,
+      "risk_posture": -0.6
+    }
+  },
+  {
+    "id": "s5-q05",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "我不太会因为别人都在上头，就跟着把风险当成热度。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "risk_posture": -0.6,
+      "evidence_reliance": 0.8
+    }
+  },
+  {
+    "id": "s5-q06",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "我会区分“真正想要”和“只是因为比较而想要”。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "status_sensitivity": 0.8,
+      "evidence_reliance": 0.4
+    }
+  },
+  {
+    "id": "s5-q07",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "short_answer",
+    "prompt_cn": "说一次你差点因为面子做了不该做的决定。",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "risk_posture",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": 3,
+    "manual_dims": [
+      "status_sensitivity",
+      "risk_posture",
+      "evidence_reliance"
+    ]
+  },
+  {
+    "id": "s5-q08",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "如果一个机会来得太快，我反而会先怀疑自己的判断有没有被刺激。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "risk_posture": -0.5,
+      "evidence_reliance": 0.7
+    }
+  },
+  {
+    "id": "s5-q09",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更让你有冲动的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "novelty_drive",
+      "risk-and-status",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": 3,
+    "options": {
+      "A": "别人低估你",
+      "B": "别人走得比你快"
+    },
+    "choice_effects": {
+      "A": {
+        "status_sensitivity": 1.0
+      },
+      "B": {
+        "status_sensitivity": 1.2,
+        "novelty_drive": 0.3
+      }
+    }
+  },
+  {
+    "id": "s5-q10",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "在金钱和自由冲突时，我会先看这是不是长期交换得来。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "long_termism": 0.8,
+      "risk_posture": 0.2
+    }
+  },
+  {
+    "id": "s5-q11",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "我能承受合理风险，但不喜欢无把握的硬赌。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "risk_posture": 0.4,
+      "evidence_reliance": 0.8
+    }
+  },
+  {
+    "id": "s5-q12",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "如果我公开失败了，我会比结果本身更在意后续怎么被看。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk-and-status",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "status_sensitivity": 1.0
+    }
+  },
+  {
+    "id": "s5-q13",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "我能分辨自己到底是想赢，还是只是不能输。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 0.7,
+      "evidence_reliance": 0.4
+    }
+  },
+  {
+    "id": "s5-q14",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "我更尊重“长期可复制”的收益，而不是一次性的高光。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 0.8,
+      "risk_posture": -0.2
+    }
+  },
+  {
+    "id": "s5-q15",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你的风险观是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "novelty_drive",
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "options": {
+      "A": "先看最坏会不会伤筋动骨",
+      "B": "先看最好值不值得一试"
+    },
+    "choice_effects": {
+      "A": {
+        "risk_posture": -1.0,
+        "long_termism": 0.5
+      },
+      "B": {
+        "risk_posture": 1.0,
+        "novelty_drive": 0.6
+      }
+    }
+  },
+  {
+    "id": "s5-q16",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "我对“别人会不会觉得我不行”这件事并非不在意。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk-and-status",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 0.8
+    }
+  },
+  {
+    "id": "s5-q17",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "如果一个选择会让我更依赖别人，我会提高警惕。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 0.5,
+      "risk_posture": -0.4
+    }
+  },
+  {
+    "id": "s5-q18",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "short_answer",
+    "prompt_cn": "你最想赢过的，究竟是事情本身，还是某种评价？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "risk-and-status",
+      "risk_posture",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "status_sensitivity",
+      "long_termism",
+      "risk_posture"
+    ]
+  },
+  {
+    "id": "s5-q19",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "我对快速成名或快速翻盘类故事有本能戒心。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": -0.7,
+      "evidence_reliance": 0.5
+    }
+  },
+  {
+    "id": "s5-q20",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "short_answer",
+    "prompt_cn": "说一次你明知有机会却故意没上的经历。为什么？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "risk-and-status",
+      "risk_posture",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "risk_posture",
+      "long_termism",
+      "status_sensitivity"
+    ]
+  },
+  {
+    "id": "s5-q21",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "当高收益但不稳时，我仍会优先承担试错。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": 1.0
+    }
+  },
+  {
+    "id": "s5-q22",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "只要需要公开比较，我也会尽量留意外部评价的牵引，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk-and-status",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 1.0
+    }
+  },
+  {
+    "id": "s5-q23",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "面对机会来得太快，我不太愿意跳过看长远后果这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "risk-and-status",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s5-q24",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次别人比你更受认可的经历。那次经历暴露了你哪一面？（风险之潮·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "evidence_reliance"
+    ]
+  },
+  {
+    "id": "s5-q25",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "就算别人未必立刻看出来，输掉会很难看也会影响我是否还会尝试新的路径。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "novelty_drive",
+      "risk-and-status",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "novelty_drive": 1.0
+    }
+  },
+  {
+    "id": "s5-q26",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "在高收益但不稳里，我会比平时更明确地要求自己承担试错。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": 1.0
+    }
+  },
+  {
+    "id": "s5-q27",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "当需要公开比较时，我仍会优先留意外部评价的牵引。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk-and-status",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 1.0
+    }
+  },
+  {
+    "id": "s5-q28",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "只要机会来得太快，我也会尽量看长远后果，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "risk-and-status",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s5-q29",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "面对别人比你更受认可，我不太愿意跳过先看根据和验证这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s5-q30",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次输掉会很难看的经历。那次经历暴露了你哪一面？（风险之潮·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "novelty_drive",
+      "risk-and-status",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "novelty_drive"
+    ]
+  },
+  {
+    "id": "s5-q31",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "在外人看不出的情况下，高收益但不稳也会影响我是否还会承担试错。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": 1.0
+    }
+  },
+  {
+    "id": "s5-q32",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "在需要公开比较里，我会比平时更明确地要求自己留意外部评价的牵引。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk-and-status",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 1.0
+    }
+  },
+  {
+    "id": "s5-q33",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "当机会来得太快时，我仍会优先看长远后果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "risk-and-status",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s5-q34",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "只要别人比你更受认可，我也会尽量先看根据和验证，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "risk-and-status",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s5-q35",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "面对输掉会很难看，我不太愿意跳过尝试新的路径这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "novelty_drive",
+      "risk-and-status",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "novelty_drive": 1.0
+    }
+  },
+  {
+    "id": "s5-q36",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次高收益但不稳的经历。那次经历暴露了你哪一面？（风险之潮·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "risk-and-status",
+      "risk_posture",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "risk_posture"
+    ]
+  },
+  {
+    "id": "s5-q37",
+    "stage_index": 5,
+    "stage_key": "risk-and-status",
+    "stage_name_cn": "风险之潮",
+    "type": "scale_5",
+    "prompt_cn": "哪怕别人暂时看不出来，需要公开比较也会影响我是否还会留意外部评价的牵引。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "risk-and-status",
+      "status_sensitivity",
+      "风险之潮"
+    ],
+    "high_batch": 5,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 1.0
+    }
+  },
+  {
+    "id": "s6-q01",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "压力一大，我会先收紧外部接触，而不是先向外求助。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "privacy_guard",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "privacy_guard": 0.8,
+      "emotional_regulation": -0.2
+    }
+  },
+  {
+    "id": "s6-q02",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "被误解时，我的第一反应常常不是解释，而是先冷下来。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "privacy_guard",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "emotional_regulation": 0.5,
+      "privacy_guard": 0.5
+    }
+  },
+  {
+    "id": "s6-q03",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你被刺到时的反应是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": true,
+    "tags": [
+      "emotional_regulation",
+      "expression_directness",
+      "pressure-well",
+      "privacy_guard",
+      "relation_boundary",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": 2,
+    "mid_batch": 1,
+    "options": {
+      "A": "表面没事，内里开始收紧",
+      "B": "当场顶回去，至少把边界立住"
+    },
+    "choice_effects": {
+      "A": {
+        "privacy_guard": 1.0,
+        "emotional_regulation": 0.3
+      },
+      "B": {
+        "expression_directness": 1.0,
+        "relation_boundary": 0.6
+      }
+    }
+  },
+  {
+    "id": "s6-q04",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "情绪差的时候，我对秩序和可控感的需求会上升。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "structure_need",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": 2,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "structure_need": 0.8,
+      "emotional_regulation": -0.3
+    }
+  },
+  {
+    "id": "s6-q05",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "我会在心里反复回放某句刺到我的话。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "status_sensitivity",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "emotional_regulation": -0.7,
+      "status_sensitivity": 0.4
+    }
+  },
+  {
+    "id": "s6-q06",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "我不一定会爆发，但会通过撤退、降频或沉默来保护自己。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "privacy_guard",
+      "relation_boundary",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "privacy_guard": 0.8,
+      "relation_boundary": 0.5
+    }
+  },
+  {
+    "id": "s6-q07",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "short_answer",
+    "prompt_cn": "你生气时最像哪一种：变硬、变冷、变快，还是变乱？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "expression_directness",
+      "pressure-well",
+      "privacy_guard",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": 3,
+    "manual_dims": [
+      "emotional_regulation",
+      "expression_directness",
+      "privacy_guard"
+    ]
+  },
+  {
+    "id": "s6-q08",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "当我累到一定程度，耐心和宽容会明显下降。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "emotional_regulation": -0.6
+    }
+  },
+  {
+    "id": "s6-q09",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更让你失控的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "expression_directness",
+      "pressure-well",
+      "relation_boundary",
+      "status_sensitivity",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": 3,
+    "options": {
+      "A": "被误解成不是你本来的意思",
+      "B": "被当作理所当然地消耗"
+    },
+    "choice_effects": {
+      "A": {
+        "status_sensitivity": 0.6,
+        "expression_directness": 0.4
+      },
+      "B": {
+        "relation_boundary": 1.0
+      }
+    }
+  },
+  {
+    "id": "s6-q10",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "羞耻感比愤怒更容易让我沉默。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "status_sensitivity",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "emotional_regulation": -0.5,
+      "status_sensitivity": 0.6
+    }
+  },
+  {
+    "id": "s6-q11",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "我会通过收拾、整理、重新排结构来恢复一点掌控感。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "structure_need",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "structure_need": 0.8,
+      "emotional_regulation": 0.3
+    }
+  },
+  {
+    "id": "s6-q12",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "我不喜欢在情绪最热的时候做关键决定。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "long_termism",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "emotional_regulation": 0.8,
+      "long_termism": 0.3
+    }
+  },
+  {
+    "id": "s6-q13",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "如果被连续压着，我会在某个点突然变得异常硬。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "expression_directness",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": -0.4,
+      "expression_directness": 0.5
+    }
+  },
+  {
+    "id": "s6-q14",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "我会为自己情绪失控后的样子提前设一道防线。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "privacy_guard",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": 0.7,
+      "privacy_guard": 0.3
+    }
+  },
+  {
+    "id": "s6-q15",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你的自我保护是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "execution_activation",
+      "pressure-well",
+      "privacy_guard",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "options": {
+      "A": "先把人和信息隔开",
+      "B": "先把事情做完再说"
+    },
+    "choice_effects": {
+      "A": {
+        "privacy_guard": 1.0
+      },
+      "B": {
+        "execution_activation": 0.8,
+        "emotional_regulation": 0.2
+      }
+    }
+  },
+  {
+    "id": "s6-q16",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "当外界评价很强时，我的自我调节会更吃力。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "status_sensitivity",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 0.8,
+      "emotional_regulation": -0.5
+    }
+  },
+  {
+    "id": "s6-q17",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "我比很多人更能察觉自己快到极限的征兆。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": 0.6
+    }
+  },
+  {
+    "id": "s6-q18",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "short_answer",
+    "prompt_cn": "说一次你后来意识到自己其实已经很不对劲的时刻。",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "privacy_guard",
+      "structure_need",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "emotional_regulation",
+      "structure_need",
+      "privacy_guard"
+    ]
+  },
+  {
+    "id": "s6-q19",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "如果压力来自亲近的人，我反而更难直接说出真实感受。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "privacy_guard",
+      "relation_boundary",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 0.7,
+      "relation_boundary": 0.4
+    }
+  },
+  {
+    "id": "s6-q20",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "short_answer",
+    "prompt_cn": "你通常怎样把自己从糟糕状态里拉回来？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "novelty_drive",
+      "pressure-well",
+      "structure_need",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "emotional_regulation",
+      "structure_need",
+      "novelty_drive"
+    ]
+  },
+  {
+    "id": "s6-q21",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "当连续失控几天时，我仍会优先把情绪稳住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": 1.0
+    }
+  },
+  {
+    "id": "s6-q22",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "只要被误解，我也会尽量保留不公开的部分，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "privacy_guard",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s6-q23",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "面对被否定，我不太愿意跳过守住边界这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "relation_boundary",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s6-q24",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次很想反击的经历。那次经历暴露了你哪一面？（压力之井·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "structure_need",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "structure_need"
+    ]
+  },
+  {
+    "id": "s6-q25",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "即便别人不一定会发现，已经很累还得应付也会影响我是否还会容纳一点未确定。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s6-q26",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "在连续失控几天里，我会比平时更明确地要求自己把情绪稳住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": 1.0
+    }
+  },
+  {
+    "id": "s6-q27",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "当被误解时，我仍会优先保留不公开的部分。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "privacy_guard",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s6-q28",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "只要被否定，我也会尽量守住边界，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "relation_boundary",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s6-q29",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "面对很想反击，我不太愿意跳过把结构立住这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "structure_need",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s6-q30",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次已经很累还得应付的经历。那次经历暴露了你哪一面？（压力之井·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "ambiguity_tolerance"
+    ]
+  },
+  {
+    "id": "s6-q31",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "就算外表上看不出来，连续失控几天也会影响我是否还会把情绪稳住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "emotional_regulation": 1.0
+    }
+  },
+  {
+    "id": "s6-q32",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "在被误解里，我会比平时更明确地要求自己保留不公开的部分。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "privacy_guard",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s6-q33",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "当被否定时，我仍会优先守住边界。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "relation_boundary",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s6-q34",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "只要很想反击，我也会尽量把结构立住，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "structure_need",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s6-q35",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "面对已经很累还得应付，我不太愿意跳过容纳一点未确定这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s6-q36",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次连续失控几天的经历。那次经历暴露了你哪一面？（压力之井·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "pressure-well",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "emotional_regulation"
+    ]
+  },
+  {
+    "id": "s6-q37",
+    "stage_index": 6,
+    "stage_key": "pressure-well",
+    "stage_name_cn": "压力之井",
+    "type": "scale_5",
+    "prompt_cn": "即使外人当下未必看出来，被误解也会影响我是否还会保留不公开的部分。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "pressure-well",
+      "privacy_guard",
+      "压力之井"
+    ],
+    "high_batch": 6,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": 1.0
+    }
+  },
+  {
+    "id": "s7-q01",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "tradeoff_ab",
+    "prompt_cn": "如果没人会知道结果，你更可能选择？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": true,
+    "tags": [
+      "counterfactual-maze",
+      "relation_boundary",
+      "risk_posture",
+      "structure_need",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "options": {
+      "A": "更真实但更冒险的路",
+      "B": "更稳妥但没那么像你的路"
+    },
+    "choice_effects": {
+      "A": {
+        "risk_posture": 1.0,
+        "relation_boundary": 0.4
+      },
+      "B": {
+        "risk_posture": -0.8,
+        "structure_need": 0.5
+      }
+    }
+  },
+  {
+    "id": "s7-q02",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "如果不会失败，我会尝试明显更不一样的人生路径。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "counterfactual-maze",
+      "novelty_drive",
+      "risk_posture",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "novelty_drive": 0.8,
+      "risk_posture": 0.7
+    }
+  },
+  {
+    "id": "s7-q03",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "如果没有外界期待，我会删掉一些现在背着的角色义务。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "counterfactual-maze",
+      "novelty_drive",
+      "relation_boundary",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": 2,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "relation_boundary": 0.6,
+      "novelty_drive": 0.5
+    }
+  },
+  {
+    "id": "s7-q04",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "如果可以重来，我更想改的是选择机制，而不是某个单点结果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "counterfactual-maze",
+      "evidence_reliance",
+      "long_termism",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": 2,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "evidence_reliance": 0.6,
+      "long_termism": 0.6
+    }
+  },
+  {
+    "id": "s7-q05",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "我会想象“另一个可能的我”，而且这种想象不止一次。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "novelty_drive",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "novelty_drive": 0.8
+    }
+  },
+  {
+    "id": "s7-q06",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "只要成本足够低，我对试试别的活法并不排斥。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "novelty_drive",
+      "risk_posture",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "novelty_drive": 0.7,
+      "risk_posture": 0.4
+    }
+  },
+  {
+    "id": "s7-q07",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "short_answer",
+    "prompt_cn": "如果没有现实后果，你最想马上停止什么？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "long_termism",
+      "novelty_drive",
+      "relation_boundary",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": 3,
+    "manual_dims": [
+      "relation_boundary",
+      "novelty_drive",
+      "long_termism"
+    ]
+  },
+  {
+    "id": "s7-q08",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你会后悔的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "long_termism",
+      "novelty_drive",
+      "risk_posture",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": 3,
+    "options": {
+      "A": "没试",
+      "B": "试了但摔了"
+    },
+    "choice_effects": {
+      "A": {
+        "risk_posture": 0.8,
+        "novelty_drive": 0.6
+      },
+      "B": {
+        "risk_posture": -0.6,
+        "long_termism": 0.2
+      }
+    }
+  },
+  {
+    "id": "s7-q09",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "如果更有钱，我不一定会更张扬，可能只是把选择权拿回来。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "long_termism",
+      "relation_boundary",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "long_termism": 0.5,
+      "relation_boundary": 0.4
+    }
+  },
+  {
+    "id": "s7-q10",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "我对“如果当时我那样选会怎样”这种反事实想象并不陌生。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "long_termism",
+      "status_sensitivity",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "long_termism": 0.3,
+      "status_sensitivity": 0.4
+    }
+  },
+  {
+    "id": "s7-q11",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "我会把“真想要”和“被环境塑造出来的想要”分开想。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "evidence_reliance",
+      "novelty_drive",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "evidence_reliance": 0.6,
+      "novelty_drive": 0.4
+    }
+  },
+  {
+    "id": "s7-q12",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "如果世界没那么吵，我可能会做出更慢但更像自己的决定。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "long_termism",
+      "status_sensitivity",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "long_termism": 0.7,
+      "status_sensitivity": -0.2
+    }
+  },
+  {
+    "id": "s7-q13",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "如果没有比较压力，我对很多目标的急迫程度会下降。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "status_sensitivity",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 0.9
+    }
+  },
+  {
+    "id": "s7-q14",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "我不是没有野心，只是会怀疑那是不是我真正的野心。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "evidence_reliance",
+      "status_sensitivity",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 0.7,
+      "evidence_reliance": 0.5
+    }
+  },
+  {
+    "id": "s7-q15",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更难放下的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "long_termism",
+      "novelty_drive",
+      "risk_posture",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "options": {
+      "A": "可能属于自己的那条路",
+      "B": "已经投入很多的旧路径"
+    },
+    "choice_effects": {
+      "A": {
+        "novelty_drive": 0.8
+      },
+      "B": {
+        "long_termism": 0.4,
+        "risk_posture": -0.4
+      }
+    }
+  },
+  {
+    "id": "s7-q16",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "如果别人不再期待我扮演某种稳定角色，我会更轻一点。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "novelty_drive",
+      "relation_boundary",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 0.6,
+      "novelty_drive": 0.6
+    }
+  },
+  {
+    "id": "s7-q17",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "我会用“如果以后想起今天，会不会后悔”来逼近更真实的选择。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "long_termism",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 0.8
+    }
+  },
+  {
+    "id": "s7-q18",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "short_answer",
+    "prompt_cn": "如果未来的你能提醒现在的你一句话，它会提醒什么？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "evidence_reliance",
+      "execution_activation",
+      "long_termism",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "long_termism",
+      "evidence_reliance",
+      "execution_activation"
+    ]
+  },
+  {
+    "id": "s7-q19",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "如果没人给我贴标签，我会更愿意暴露还不成熟的那一面。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "novelty_drive",
+      "privacy_guard",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "privacy_guard": -0.5,
+      "novelty_drive": 0.5
+    }
+  },
+  {
+    "id": "s7-q20",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "short_answer",
+    "prompt_cn": "说一个你一直没放弃想象、但也一直没真正去做的版本。",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "execution_activation",
+      "novelty_drive",
+      "risk_posture",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "novelty_drive",
+      "risk_posture",
+      "execution_activation"
+    ]
+  },
+  {
+    "id": "s7-q21",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "当如果没人知道时，我仍会优先承担试错。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "risk_posture",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": 1.0
+    }
+  },
+  {
+    "id": "s7-q22",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "只要如果不会失败，我也会尽量尝试新的路径，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "novelty_drive",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "novelty_drive": 1.0
+    }
+  },
+  {
+    "id": "s7-q23",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "面对如果更有钱，我不太愿意跳过留意外部评价的牵引这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "status_sensitivity",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 1.0
+    }
+  },
+  {
+    "id": "s7-q24",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次如果能重来的经历。那次经历暴露了你哪一面？（反事实迷宫·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "long_termism",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "long_termism"
+    ]
+  },
+  {
+    "id": "s7-q25",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "哪怕别人未必察觉，如果别人不期待你也会影响我是否还会容纳一点未确定。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "counterfactual-maze",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s7-q26",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "在如果没人知道里，我会比平时更明确地要求自己承担试错。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "risk_posture",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": 1.0
+    }
+  },
+  {
+    "id": "s7-q27",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "当如果不会失败时，我仍会优先尝试新的路径。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "novelty_drive",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "novelty_drive": 1.0
+    }
+  },
+  {
+    "id": "s7-q28",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "只要如果更有钱，我也会尽量留意外部评价的牵引，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "status_sensitivity",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 1.0
+    }
+  },
+  {
+    "id": "s7-q29",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "面对如果能重来，我不太愿意跳过看长远后果这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "long_termism",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s7-q30",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次如果别人不期待你的经历。那次经历暴露了你哪一面？（反事实迷宫·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "counterfactual-maze",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "ambiguity_tolerance"
+    ]
+  },
+  {
+    "id": "s7-q31",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "就算没人能立刻看出来，如果没人知道也会影响我是否还会承担试错。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "risk_posture",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "risk_posture": 1.0
+    }
+  },
+  {
+    "id": "s7-q32",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "在如果不会失败里，我会比平时更明确地要求自己尝试新的路径。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "novelty_drive",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "novelty_drive": 1.0
+    }
+  },
+  {
+    "id": "s7-q33",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "当如果更有钱时，我仍会优先留意外部评价的牵引。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "status_sensitivity",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "status_sensitivity": 1.0
+    }
+  },
+  {
+    "id": "s7-q34",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "只要如果能重来，我也会尽量看长远后果，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "long_termism",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s7-q35",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "面对如果别人不期待你，我不太愿意跳过容纳一点未确定这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "counterfactual-maze",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s7-q36",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次如果没人知道的经历。那次经历暴露了你哪一面？（反事实迷宫·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "risk_posture",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "risk_posture"
+    ]
+  },
+  {
+    "id": "s7-q37",
+    "stage_index": 7,
+    "stage_key": "counterfactual-maze",
+    "stage_name_cn": "反事实迷宫",
+    "type": "scale_5",
+    "prompt_cn": "在外人看不出来时，如果不会失败也会影响我是否还会尝试新的路径。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "counterfactual-maze",
+      "novelty_drive",
+      "反事实迷宫"
+    ],
+    "high_batch": 7,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "novelty_drive": 1.0
+    }
+  },
+  {
+    "id": "s8-q01",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "一个项目刚开始时，我通常更想先把框架搭清楚。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "structure_need": 1.0,
+      "execution_activation": 0.3
+    }
+  },
+  {
+    "id": "s8-q02",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "任务一旦被拆成可执行的小步，我的启动阻力会明显下降。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "execution_activation": 0.9,
+      "structure_need": 0.4
+    }
+  },
+  {
+    "id": "s8-q03",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你的卡点是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": true,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": 2,
+    "mid_batch": 1,
+    "options": {
+      "A": "起不来",
+      "B": "起得来但收不住或收不好"
+    },
+    "choice_effects": {
+      "A": {
+        "execution_activation": -1.0
+      },
+      "B": {
+        "structure_need": 0.7,
+        "execution_activation": 0.3
+      }
+    }
+  },
+  {
+    "id": "s8-q04",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "如果目标不清，我会宁可先问清楚，也不想盲做。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "action-bridge",
+      "ambiguity_tolerance",
+      "evidence_reliance",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": 2,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "ambiguity_tolerance": -0.7,
+      "evidence_reliance": 0.7
+    }
+  },
+  {
+    "id": "s8-q05",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "我会高估自己“想做”和“真的会做”之间的一致性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "evidence_reliance",
+      "execution_activation",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "execution_activation": -0.8,
+      "evidence_reliance": 0.4
+    }
+  },
+  {
+    "id": "s8-q06",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "合作对象如果掉链子，我会很快重新分配结构和责任。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "expression_directness",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "structure_need": 0.8,
+      "expression_directness": 0.4
+    }
+  },
+  {
+    "id": "s8-q07",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "short_answer",
+    "prompt_cn": "你最常拖的是哪一类事？为什么偏偏是它？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "ambiguity_tolerance",
+      "execution_activation",
+      "status_sensitivity",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": 3,
+    "manual_dims": [
+      "execution_activation",
+      "status_sensitivity",
+      "ambiguity_tolerance"
+    ]
+  },
+  {
+    "id": "s8-q08",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "我更擅长开启，还是更擅长把尾巴收干净，这两者并不总一致。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "execution_activation": 0.5,
+      "structure_need": 0.5
+    }
+  },
+  {
+    "id": "s8-q09",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你的推进方式是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "ambiguity_tolerance",
+      "evidence_reliance",
+      "execution_activation",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": 3,
+    "options": {
+      "A": "先做出一版，再不断修",
+      "B": "先想清楚，再集中出手"
+    },
+    "choice_effects": {
+      "A": {
+        "execution_activation": 1.0,
+        "ambiguity_tolerance": 0.5
+      },
+      "B": {
+        "structure_need": 1.0,
+        "evidence_reliance": 0.4
+      }
+    }
+  },
+  {
+    "id": "s8-q10",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "我不喜欢把本来复杂的事假装成“很简单”来骗自己开工。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "evidence_reliance",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "evidence_reliance": 0.7,
+      "structure_need": 0.4
+    }
+  },
+  {
+    "id": "s8-q11",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "我对截止日期不是没感觉，而是会受它影响到情绪和判断。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "emotional_regulation",
+      "execution_activation",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "emotional_regulation": -0.4,
+      "execution_activation": 0.3
+    }
+  },
+  {
+    "id": "s8-q12",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "只要看见路径，我的行动力其实并不低。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "execution_activation": 0.8
+    }
+  },
+  {
+    "id": "s8-q13",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "当任务太大时，我更容易被整体感压住，而不是被单一步骤压住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "ambiguity_tolerance",
+      "execution_activation",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": -0.7,
+      "execution_activation": -0.4
+    }
+  },
+  {
+    "id": "s8-q14",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "我会通过列框架、做清单、改命名来给自己找回推进感。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 0.7,
+      "execution_activation": 0.5
+    }
+  },
+  {
+    "id": "s8-q15",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更像你的返工来源是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "long_termism",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "options": {
+      "A": "开始得太快",
+      "B": "开始得太慢"
+    },
+    "choice_effects": {
+      "A": {
+        "execution_activation": 0.7,
+        "structure_need": -0.2
+      },
+      "B": {
+        "execution_activation": -0.8,
+        "long_termism": 0.2
+      }
+    }
+  },
+  {
+    "id": "s8-q16",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "我喜欢知道什么算完成，什么只是还在热闹。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "evidence_reliance",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 0.8,
+      "evidence_reliance": 0.6
+    }
+  },
+  {
+    "id": "s8-q17",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "一旦进入状态，我对推进速度和质量都会有要求。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "aesthetic_minimalism",
+      "execution_activation",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 0.8,
+      "aesthetic_minimalism": 0.3
+    }
+  },
+  {
+    "id": "s8-q18",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "short_answer",
+    "prompt_cn": "说一次你本来计划得很好，但最后完全没按计划走的经历。",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "ambiguity_tolerance",
+      "emotional_regulation",
+      "execution_activation",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "execution_activation",
+      "ambiguity_tolerance",
+      "emotional_regulation"
+    ]
+  },
+  {
+    "id": "s8-q19",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "我会对“还没做就已经很会解释”这件事保持警惕。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "evidence_reliance",
+      "status_sensitivity",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 0.8,
+      "status_sensitivity": -0.2
+    }
+  },
+  {
+    "id": "s8-q20",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "short_answer",
+    "prompt_cn": "你真正需要的，是更强约束，还是更清晰起点？为什么？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "ambiguity_tolerance",
+      "execution_activation",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "execution_activation",
+      "structure_need",
+      "ambiguity_tolerance"
+    ]
+  },
+  {
+    "id": "s8-q21",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "当项目刚开始时，我仍会优先把事情真正推进。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 1.0
+    }
+  },
+  {
+    "id": "s8-q22",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "只要快截止了，我也会尽量把结构立住，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s8-q23",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "面对合作对象掉链子，我不太愿意跳过容纳一点未确定这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "ambiguity_tolerance",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s8-q24",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次任务太大的经历。那次经历暴露了你哪一面？（行动之桥·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "long_termism",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "long_termism"
+    ]
+  },
+  {
+    "id": "s8-q25",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "即便别人未必看得出来，连续几天没状态也会影响我是否还会先看根据和验证。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "evidence_reliance",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s8-q26",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "在项目刚开始里，我会比平时更明确地要求自己把事情真正推进。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 1.0
+    }
+  },
+  {
+    "id": "s8-q27",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "当快截止了时，我仍会优先把结构立住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s8-q28",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "只要合作对象掉链子，我也会尽量容纳一点未确定，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "ambiguity_tolerance",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s8-q29",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "面对任务太大，我不太愿意跳过看长远后果这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "long_termism",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s8-q30",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次连续几天没状态的经历。那次经历暴露了你哪一面？（行动之桥·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "evidence_reliance",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "evidence_reliance"
+    ]
+  },
+  {
+    "id": "s8-q31",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "哪怕外人一时看不出来，项目刚开始也会影响我是否还会把事情真正推进。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 1.0
+    }
+  },
+  {
+    "id": "s8-q32",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "在快截止了里，我会比平时更明确地要求自己把结构立住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s8-q33",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "当合作对象掉链子时，我仍会优先容纳一点未确定。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "ambiguity_tolerance",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 1.0
+    }
+  },
+  {
+    "id": "s8-q34",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "只要任务太大，我也会尽量看长远后果，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "long_termism",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s8-q35",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "面对连续几天没状态，我不太愿意跳过先看根据和验证这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "evidence_reliance",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s8-q36",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次项目刚开始的经历。那次经历暴露了你哪一面？（行动之桥·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "execution_activation",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "execution_activation"
+    ]
+  },
+  {
+    "id": "s8-q37",
+    "stage_index": 8,
+    "stage_key": "action-bridge",
+    "stage_name_cn": "行动之桥",
+    "type": "scale_5",
+    "prompt_cn": "就算暂时看不出来，快截止了也会影响我是否还会把结构立住。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "action-bridge",
+      "structure_need",
+      "行动之桥"
+    ],
+    "high_batch": 8,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "structure_need": 1.0
+    }
+  },
+  {
+    "id": "s9-q01",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "如果只看接下来七天，我更想做的是“把一件重要的事推进”，而不是“把很多小事塞满”。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "execution_activation",
+      "long_termism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "long_termism": 0.7,
+      "execution_activation": 0.4
+    }
+  },
+  {
+    "id": "s9-q02",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "我希望未来的自己不是更像别人眼里的成功版本，而是更像自己认可的版本。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "long_termism",
+      "sealing-ring",
+      "status_sensitivity",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": 1,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "long_termism": 0.8,
+      "status_sensitivity": -0.4
+    }
+  },
+  {
+    "id": "s9-q03",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "如果把我的数字分身交给 agent，我希望它先学会我的边界，而不是先学会我的口头禅。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "privacy_guard",
+      "relation_boundary",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": 2,
+    "mid_batch": 1,
+    "scale_polarity": {
+      "relation_boundary": 0.8,
+      "privacy_guard": 0.6
+    }
+  },
+  {
+    "id": "s9-q04",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "我能接受分身只拟合一部分，但不能接受它在关键价值上跑偏。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": true,
+    "tags": [
+      "evidence_reliance",
+      "long_termism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": 2,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "long_termism": 0.8,
+      "evidence_reliance": 0.4
+    }
+  },
+  {
+    "id": "s9-q05",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "我更想让未来系统学会“我如何判断”，而不是只学会“我怎么说话”。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "expression_directness",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "evidence_reliance": 0.7,
+      "expression_directness": 0.2
+    }
+  },
+  {
+    "id": "s9-q06",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "接下来一个月，我最想改变的不是身份标签，而是某种稳定模式。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "long_termism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": 2,
+    "scale_polarity": {
+      "long_termism": 0.7,
+      "execution_activation": 0.4
+    }
+  },
+  {
+    "id": "s9-q07",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "short_answer",
+    "prompt_cn": "七天内你最想真正推进的一件事是什么？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "long_termism",
+      "relation_boundary",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": 3,
+    "manual_dims": [
+      "execution_activation",
+      "long_termism",
+      "relation_boundary"
+    ]
+  },
+  {
+    "id": "s9-q08",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "tradeoff_ab",
+    "prompt_cn": "如果必须给数字分身先装一个能力，你更选？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "expression_directness",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": 3,
+    "options": {
+      "A": "理解我的判断规则",
+      "B": "模仿我的表达风格"
+    },
+    "choice_effects": {
+      "A": {
+        "evidence_reliance": 1.0
+      },
+      "B": {
+        "expression_directness": 0.8
+      }
+    }
+  },
+  {
+    "id": "s9-q09",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "我希望系统在替我做事时，遇到不确定先问清结构，而不是自信乱补。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "sealing-ring",
+      "structure_need",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": 3,
+    "scale_polarity": {
+      "structure_need": 0.8,
+      "ambiguity_tolerance": -0.5
+    }
+  },
+  {
+    "id": "s9-q10",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "我愿意用连续几天的真实行为，来检验自己嘴上说的“我是谁”。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "execution_activation",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "evidence_reliance": 0.8,
+      "execution_activation": 0.5
+    }
+  },
+  {
+    "id": "s9-q11",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "对我来说，“像我”比“讨好我”更重要。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "relation_boundary",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "relation_boundary": 0.4,
+      "evidence_reliance": 0.6
+    }
+  },
+  {
+    "id": "s9-q12",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "如果系统越来越像我，我也希望它能诚实标出哪里还不像我。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "privacy_guard",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": 4,
+    "scale_polarity": {
+      "evidence_reliance": 0.8,
+      "privacy_guard": 0.2
+    }
+  },
+  {
+    "id": "s9-q13",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "我对未来版本自己的期待，带有明显的审美取向。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "long_termism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "aesthetic_minimalism": 0.6,
+      "long_termism": 0.4
+    }
+  },
+  {
+    "id": "s9-q14",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "我宁可慢一点，也想把“自己真正的运行逻辑”摸清。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "long_termism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 0.8,
+      "evidence_reliance": 0.6
+    }
+  },
+  {
+    "id": "s9-q15",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "tradeoff_ab",
+    "prompt_cn": "更想交给 agent 的是？",
+    "response_hint_cn": "请选择 A 或 B",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "novelty_drive",
+      "sealing-ring",
+      "structure_need",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "options": {
+      "A": "明确、重复、结构化的事",
+      "B": "模糊、探索、需要试错的事"
+    },
+    "choice_effects": {
+      "A": {
+        "structure_need": 0.8
+      },
+      "B": {
+        "novelty_drive": 0.8,
+        "ambiguity_tolerance": 0.6
+      }
+    }
+  },
+  {
+    "id": "s9-q16",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "未来半年里，我最在意的是方向越来越准，而不是看起来越来越忙。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "sealing-ring",
+      "status_sensitivity",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 0.8,
+      "status_sensitivity": -0.3
+    }
+  },
+  {
+    "id": "s9-q17",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "我希望分身保留我的克制，不要为了显得聪明而过度表演。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "expression_directness",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "aesthetic_minimalism": 0.8,
+      "expression_directness": 0.2
+    }
+  },
+  {
+    "id": "s9-q18",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "short_answer",
+    "prompt_cn": "如果你的数字分身有一条绝不能越过的红线，那会是什么？",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "privacy_guard",
+      "relation_boundary",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "relation_boundary",
+      "privacy_guard",
+      "long_termism"
+    ]
+  },
+  {
+    "id": "s9-q19",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "我愿意承认自己会变，所以分身也应该允许更新，而不是一次定型。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "ambiguity_tolerance",
+      "evidence_reliance",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "ambiguity_tolerance": 0.5,
+      "evidence_reliance": 0.5
+    }
+  },
+  {
+    "id": "s9-q20",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "short_answer",
+    "prompt_cn": "请写一句你想送给未来半年后的自己的口令。",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "emotional_regulation",
+      "execution_activation",
+      "long_termism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "long_termism",
+      "execution_activation",
+      "emotional_regulation"
+    ]
+  },
+  {
+    "id": "s9-q21",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "当未来七天时，我仍会优先看长远后果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s9-q22",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "只要未来一个月，我也会尽量把事情真正推进，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 1.0
+    }
+  },
+  {
+    "id": "s9-q23",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "面对未来半年，我不太愿意跳过先看根据和验证这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s9-q24",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次你把自己交给 agent的经历。那次经历暴露了你哪一面？（定印之环·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "aesthetic_minimalism"
+    ]
+  },
+  {
+    "id": "s9-q25",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "在别人未必看出来的时候，你回看今天也会影响我是否还会守住边界。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s9-q26",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "在未来七天里，我会比平时更明确地要求自己看长远后果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s9-q27",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "当未来一个月时，我仍会优先把事情真正推进。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 1.0
+    }
+  },
+  {
+    "id": "s9-q28",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "只要未来半年，我也会尽量先看根据和验证，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s9-q29",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "面对你把自己交给 agent，我不太愿意跳过保持干净和克制这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "aesthetic_minimalism": 1.0
+    }
+  },
+  {
+    "id": "s9-q30",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次你回看今天的经历。那次经历暴露了你哪一面？（定印之环·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "relation_boundary"
+    ]
+  },
+  {
+    "id": "s9-q31",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "即使外表上看不出来，未来七天也会影响我是否还会看长远后果。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "long_termism": 1.0
+    }
+  },
+  {
+    "id": "s9-q32",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "在未来一个月里，我会比平时更明确地要求自己把事情真正推进。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 1.0
+    }
+  },
+  {
+    "id": "s9-q33",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "当未来半年时，我仍会优先先看根据和验证。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "evidence_reliance",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "evidence_reliance": 1.0
+    }
+  },
+  {
+    "id": "s9-q34",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "只要你把自己交给 agent，我也会尽量保持干净和克制，而不是完全交给惯性。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "aesthetic_minimalism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "aesthetic_minimalism": 1.0
+    }
+  },
+  {
+    "id": "s9-q35",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "面对你回看今天，我不太愿意跳过守住边界这一步。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "relation_boundary",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "relation_boundary": 1.0
+    }
+  },
+  {
+    "id": "s9-q36",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "short_answer",
+    "prompt_cn": "回忆一次未来七天的经历。那次经历暴露了你哪一面？（定印之环·深探）",
+    "response_hint_cn": "简答；如果要进入脚本建模，可补充 manual_dimension_hints",
+    "anchor": false,
+    "tags": [
+      "long_termism",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "manual_dims": [
+      "long_termism"
+    ]
+  },
+  {
+    "id": "s9-q37",
+    "stage_index": 9,
+    "stage_key": "sealing-ring",
+    "stage_name_cn": "定印之环",
+    "type": "scale_5",
+    "prompt_cn": "就算别人暂时看不出来，未来一个月也会影响我是否还会把事情真正推进。",
+    "response_hint_cn": "1=完全不像我，5=非常像我",
+    "anchor": false,
+    "tags": [
+      "execution_activation",
+      "sealing-ring",
+      "定印之环"
+    ],
+    "high_batch": 9,
+    "low_batch": null,
+    "mid_batch": null,
+    "scale_polarity": {
+      "execution_activation": 1.0
+    }
+  }
+]

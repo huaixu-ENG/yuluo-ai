@@ -1,0 +1,47 @@
+{
+  "summary_zh": "用户最近补充了新项目记录与一段日记，显示其在创作主线推进上更强调方法沉淀，并对截图材料的处理方式有了更清晰的偏好。",
+  "new_material": [
+    {
+      "type": "project_record",
+      "title": "戚继光项目阶段记录",
+      "summary": "用户更倾向先攻一个高确定性的角色或场景资产，再扩展到更复杂的整体段落。"
+    },
+    {
+      "type": "diary",
+      "title": "近期反思摘要",
+      "summary": "用户对高脑耗难点的自责有所下降，更愿意把难点拆成单点实验。"
+    }
+  ],
+  "drift_points": ["行动启动", "情绪调节"],
+  "dimension_signals": [
+    {
+      "dimension": "行动启动",
+      "status": "rule_impact",
+      "reason": "最近推进更强调单点资产沉淀，说明系统判断执行方式正在从广泛铺开转向更短路径的真实推进。",
+      "followup": "补最近一次你从高脑耗卡住，到用一个小实验重新恢复输出的完整案例。"
+    },
+    {
+      "dimension": "情绪调节",
+      "status": "watch",
+      "reason": "面对高脑耗难点时，自责下降、拆分实验意愿上升，说明这里可能有稳定化趋势，但还不能直接写成长期结论。",
+      "followup": "补一个压力场景：你当时怎么拉回自己、用了多久、最后有没有恢复推进。"
+    }
+  ],
+  "evidence_takeaways": [
+    "最近推进更强调单点资产沉淀，而不是广泛铺开。",
+    "面对高脑耗难点时，用户更愿意拆分实验而不是继续自责。",
+    "截图材料仍可使用，但用户明确承认文字版通常更稳。"
+  ],
+  "memory_updates": {
+    "interaction_defaults": {
+      "image_material_note": "支持截图，但优先推荐文字版或 OCR 版。"
+    }
+  },
+  "kernel_updates": {
+    "decision_biases": [
+      "may switch from making to studying when cognitive load spikes",
+      "may still over-weight method purity during creative bottlenecks"
+    ]
+  },
+  "micro_policy": "新增材料后优先发 3-5 道短校准题；如果变化集中在执行与情绪维度，优先问近期真实案例。"
+}

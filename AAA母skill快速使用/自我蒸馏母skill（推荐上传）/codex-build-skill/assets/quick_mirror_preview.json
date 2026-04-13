@@ -1,0 +1,44 @@
+{
+  "name": "quick_mirror_preview",
+  "duration_minutes": 15,
+  "question_ids": [
+    "s1-q01",
+    "s1-q02",
+    "s2-q01",
+    "s3-q01",
+    "s4-q01",
+    "s5-q01",
+    "s6-q01",
+    "s7-q02",
+    "s8-q02",
+    "s9-q02"
+  ],
+  "material_request": {
+    "required": false,
+    "max_items": 1,
+    "description_cn": "预览阶段默认不主动索要主资料；如果你主动愿意补，可以给 1 段短材料或 1 个清晰片段，用来补充你最近的真实状态。"
+  },
+  "routes": [
+    {
+      "id": "continue_low",
+      "label_cn": "继续 low",
+      "when_cn": "用户还在试探阶段，愿意继续，但隐私和时间成本都比较敏感。"
+    },
+    {
+      "id": "jump_mid",
+      "label_cn": "直接 mid",
+      "when_cn": "用户愿意投入更多材料，且明显想拿去做稳定决策或协作。"
+    },
+    {
+      "id": "stop_with_summary",
+      "label_cn": "先不继续，只带走一页镜像摘要",
+      "when_cn": "用户只想先看轮廓，暂时不想进入完整蒸馏。"
+    }
+  ],
+  "preview_output_sections": [
+    "当前最可能的认知轮廓",
+    "当前还不稳的地方",
+    "最值得补的下一类证据",
+    "推荐路线：继续 low / 直接 mid / 先带走摘要"
+  ]
+}

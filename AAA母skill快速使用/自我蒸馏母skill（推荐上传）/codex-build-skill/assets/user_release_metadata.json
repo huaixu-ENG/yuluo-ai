@@ -1,0 +1,16 @@
+{
+  "package_display_name": "self-distillation",
+  "readme_title": "self-distillation - 面向 Claude / GPT / Gemini 的数字认知镜像 Skill",
+  "disclaimer_title": "self-distillation 用户说明与免责声明",
+  "skill_filename": "self-distillation（Claude&GPT通用）.skill",
+  "dialog_markdown_filename": "self-distillation集成版（Gemini及其他AI工具通用）.md",
+  "license_filename": "LICENSE",
+  "copyright_year": "2026",
+  "copyright_holder": "@羽洛廿四",
+  "author_name": "@羽洛廿四",
+  "author_bio_lines": [
+    "网络小透明，B站，抖音，小红书up主，allin ai。",
+    "通过AI蜕变的一个普通人吧，我2026年3月15日拿到手的工资还是：基础工资4500，补贴500，夜班补助800.",
+    "平日喜欢想些有的没的,在思考我是谁的情况下创作。"
+  ]
+}

@@ -1,0 +1,50 @@
+# User Guide
+
+## What this is
+This is your digital cognitive mirror skill. It tries to answer in line with your values, decision style, creative workflow, and boundary rules. It is not a soul copy and it is not a validated psychometric instrument.
+
+## How to start
+1. Install `skill.zip`.
+2. Start chatting directly.
+3. Feed it new diaries, chats, project notes, favorites summaries, or screenshots when you want it updated.
+4. Ask for the latest export handoff when you want the newest export-ready state.
+
+## The three front-door entries
+
+1. `mirror collaboration`
+2. `continue feeding new material`
+3. `refresh and prepare re-export`
+
+This package is not a sealed “finished forever” artifact.
+It is your current running mirror that can still be corrected, fed, and refreshed.
+
+## Update flow
+1. It ingests the new material.
+2. It explains which dimensions may have shifted.
+3. It asks 3-7 short calibration questions.
+4. After you answer, it updates memory.
+5. It summarizes what changed, what is still uncertain, and what evidence could overturn the current read.
+6. Then it becomes ready for export handoff.
+
+## About export
+The child skill can organize the latest memory, kernel, mirror report, method transparency note, launch sheets, and change summary.
+
+Rebuilding a fresh packaged `skill.zip` should still be done by the parent skill or the surrounding workflow.
+
+If you still have more diaries, project notes, chats, or platform traces, do not rush into export first.
+The default better order is:
+1. continue feeding new material
+2. answer short calibration questions
+3. then prepare refresh / export handoff
+
+## Good prompt examples
+- “Think about this as if you were me.”
+- “Help me push this project in my own style.”
+- “Here is new material. Ingest it and ask short calibration questions.”
+- “Prepare the latest export handoff.”
+
+## Notes
+- Chinese is the default interaction language.
+- OCR or text summaries usually work better than raw screenshots.
+- Redact third-party sensitive information before upload.
+- High-stakes issues must be escalated back to the real user.

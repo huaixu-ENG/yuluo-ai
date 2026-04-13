@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "source": "self-distillation-v3",
+  "channels": {
+    "codex": {
+      "label_zh": "Codex 用户",
+      "promise_zh": "唯一承诺可端到端跑通本地流程，生成 child skill、refresh 产物、install-readiness、delivery-handoff。",
+      "supports": [
+        "build",
+        "calibrate",
+        "forge-avatar",
+        "refresh-avatar",
+        "deterministic scripts"
+      ],
+      "supports_zh": [
+        "完整跑通 build / calibrate / forge-avatar / refresh-avatar",
+        "执行仓库内脚本与固定验证命令",
+        "生成 child skill、skill.zip、refresh 产物、install-readiness、delivery-handoff"
+      ],
+      "does_not_promise_zh": []
+    },
+    "gpt_builder": {
+      "label_zh": "GPT 会员用户",
+      "promise_zh": "承诺可在 GPT Builder 中形成高质量镜像 GPT 体验，支持知识文件、preview 验证、导出交接说明；不承诺本地直接打包 child skill。",
+      "supports": [
+        "mirror-chat",
+        "decision-review",
+        "creative-copilot",
+        "knowledge files",
+        "preview validation",
+        "export handoff guidance"
+      ],
+      "supports_zh": [
+        "镜像对话、决策镜像、创作协作",
+        "利用 knowledge files 读取报告、memory、kernel、refresh history",
+        "通过 Preview 做固定提示词验证",
+        "输出导出交接说明"
+      ],
+      "does_not_promise_zh": [
+        "本地生成新的 skill.zip",
+        "在平台内直接运行仓库脚本",
+        "平台内 deterministic packaging"
+      ]
+    },
+    "chat": {
+      "label_zh": "普通对话用户",
+      "promise_zh": "承诺可获得压缩版镜像体验与人工导出交接草案；不承诺自动构建。",
+      "supports": [
+        "compressed mirror-chat",
+        "light intake",
+        "manual export handoff"
+      ],
+      "supports_zh": [
+        "一段长文本初始化后的压缩版镜像对话",
+        "简化 intake",
+        "手工导出交接文本草案"
+      ],
+      "does_not_promise_zh": [
+        "自动 child skill 打包",
+        "deterministic refresh",
+        "repo 脚本执行",
+        "平台内 deterministic packaging"
+      ]
+    }
+  },
+  "shared_constraints_zh": [
+    "GPT Builder 走 Instructions + Knowledge (+ Actions) 的官方路径，不假设支持直接导入当前 skill.zip。",
+    "GPT 与普通对话两条线都不能声称自己已经在本地打包 child skill。",
+    "所有渠道都必须保留高风险升级、非意识复制、证据不足时明确说不稳这些边界。"
+  ]
+}

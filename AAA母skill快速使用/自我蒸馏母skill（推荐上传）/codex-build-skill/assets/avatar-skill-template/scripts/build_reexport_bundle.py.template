@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--note",
+        default=(
+            "This child skill prepares export handoff materials only. "
+            "Use the parent skill or surrounding workflow to rebuild a fresh skill.zip."
+        ),
+    )
+    parser.add_argument("--out", required=True)
+    args = parser.parse_args()
+
+    Path(args.out).write_text(args.note + "\n", encoding="utf-8")
+    print(f"[OK] wrote {args.out}")
+
+
+if __name__ == "__main__":
+    main()

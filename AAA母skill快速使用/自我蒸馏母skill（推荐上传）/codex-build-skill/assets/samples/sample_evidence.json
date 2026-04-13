@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "source_type": "long_form_reflection",
+      "weight": 0.6,
+      "dimension_hints": {
+        "long_termism": 0.8,
+        "privacy_guard": 0.7,
+        "evidence_reliance": 0.6,
+        "relation_boundary": 0.5
+      },
+      "summary": "长期文字表达更看重长期后果、边界与审慎表达。"
+    },
+    {
+      "source_type": "platform_trace",
+      "weight": 0.45,
+      "dimension_hints": {
+        "aesthetic_minimalism": 0.4,
+        "novelty_drive": -0.2,
+        "structure_need": 0.5
+      },
+      "summary": "收藏与主动搜索偏向结构化、长期主题。"
+    },
+    {
+      "source_type": "relationship_language",
+      "weight": 0.4,
+      "dimension_hints": {
+        "expression_directness": 0.2,
+        "privacy_guard": 0.5,
+        "emotional_regulation": 0.3
+      },
+      "summary": "与不同对象交流时有明显边界与语气切换。"
+    }
+  ]
+}
